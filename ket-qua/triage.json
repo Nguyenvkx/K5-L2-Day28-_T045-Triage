@@ -1,0 +1,202 @@
+[
+  {
+    "ep": "01-id-P20221-38",
+    "root_cause": "MDL",
+    "evidence": "id ở 1/10 frame của track. Trung vị 21 điểm LiDAR trong hộp v2 ở các frame lỗi, khoảng cách trung vị trong đoạn 33.17 m. Ở lần đổi đầu, ID nhãn 1329 → 1324 sau 1 frame. Hai track cùng tồn tại 12 frame. V1 giữ cùng ID trên hai hộp nhãn. Sau bù chuyển động xe, tâm hai hộp nhãn cách nhau 2.96 m, hai hộp v2 cách nhau 3.08 m. Nếu giữ ID nhãn cũ, độ dịch chuyển là 1.22 m. Mã tạm. Hai bản đều chuyển giữa hai nhãn. Kiểm tra hướng di chuyển hai vật trước điểm giao."
+  },
+  {
+    "ep": "03-cls-L1112-7",
+    "root_cause": "LBL",
+    "evidence": "cls ở 1/19 frame của track. Trung vị 1038 điểm LiDAR trong hộp nhãn ở các frame lỗi, khoảng cách trung vị trong đoạn 12.76 m. V1 cũng có lỗi cùng loại ở 1/1 lượt khớp. Class phổ biến của nhãn là 1, v2 là 2. Hai bản dự đoán cùng class ở 1/1 lượt cùng khớp. Trong 15 track nhãn gần nhất theo kích thước trung vị, 2 thuộc class 2 và 13 thuộc class 1. Ngoài đoạn lỗi, 0/18 hộp nhãn thuộc class 2. Mã tạm. So kích thước và hình dạng cụm điểm với các track cùng class."
+  },
+  {
+    "ep": "03-id-L1125-13",
+    "root_cause": "MDL",
+    "evidence": "id ở 1/12 frame của track. Trung vị 27 điểm LiDAR trong hộp nhãn ở các frame lỗi, khoảng cách trung vị trong đoạn 31.81 m. Ở lần đổi đầu, ID dự đoán 20042 → 20060 sau 8 frame. Hai track cùng tồn tại 0 frame. V1 giữ cùng ID trên hai hộp nhãn. Sau bù chuyển động xe, tâm hai hộp nhãn cách nhau 8.98 m, hai hộp v2 cách nhau 8.74 m. Trong 7 frame nhãn giữa hai lượt khớp, trung vị 24 điểm, so với 21 và 27 điểm ở hai đầu."
+  },
+  {
+    "ep": "03-id-L1353-47",
+    "root_cause": "MDL",
+    "evidence": "id ở 1/16 frame của track. Trung vị 20 điểm LiDAR trong hộp nhãn ở các frame lỗi, khoảng cách trung vị trong đoạn 35.62 m. Ở lần đổi đầu, ID dự đoán 20230 → 20227 sau 1 frame. Hai track cùng tồn tại 16 frame. V1 giữ cùng ID trên hai hộp nhãn. Sau bù chuyển động xe, tâm hai hộp nhãn cách nhau 0.05 m, hai hộp v2 cách nhau 0.14 m."
+  },
+  {
+    "ep": "05-size-L1415-29",
+    "root_cause": "MDL",
+    "evidence": "size ở 1/1 frame của track. Trung vị 86 điểm LiDAR trong hộp nhãn ở các frame lỗi, khoảng cách trung vị trong đoạn 44.91 m. 1/1 frame lỗi gần khoảng đứt, cao nhất 1 track cùng loại lỗi so với trung bình 0.3 ở xa khoảng đứt. V1 cũng có lỗi cùng loại ở 0/1 lượt khớp. Tỷ số cạnh lệch nhất có trung vị 1.57 lần. Bước nhảy diện tích nhãn lớn nhất trong cửa sổ ±2 frame là 0.0 m². V1 phù hợp với nhãn ở phần lớn frame lỗi của v2."
+  },
+  {
+    "ep": "05-size-L1145-3",
+    "root_cause": "MDL",
+    "evidence": "size ở 1/1 frame của track. Trung vị 32 điểm LiDAR trong hộp nhãn ở các frame lỗi, khoảng cách trung vị trong đoạn 58.15 m. 1/1 frame lỗi gần khoảng đứt, cao nhất 1 track cùng loại lỗi so với trung bình 0.3 ở xa khoảng đứt. V1 cũng có lỗi cùng loại ở 0/1 lượt khớp. Tỷ số cạnh lệch nhất có trung vị 1.58 lần. Bước nhảy diện tích nhãn lớn nhất trong cửa sổ ±2 frame là 0.0 m². V1 phù hợp với nhãn ở phần lớn frame lỗi của v2."
+  },
+  {
+    "ep": "05-id-P20280-27",
+    "root_cause": "MDL",
+    "evidence": "id ở 1/3 frame của track. Trung vị 260 điểm LiDAR trong hộp v2 ở các frame lỗi, khoảng cách trung vị trong đoạn 29.98 m. 1/1 frame lỗi gần khoảng đứt, cao nhất 2 track cùng loại lỗi so với trung bình 0.2 ở xa khoảng đứt. Ở lần đổi đầu, ID nhãn 1370 → 1368 sau 1 frame. Hai track cùng tồn tại 3 frame. V1 ghép hai ID khác nhau. Sau bù chuyển động xe, tâm hai hộp nhãn cách nhau 3.31 m, hai hộp v2 cách nhau 3.31 m. Nếu giữ ID nhãn cũ, độ dịch chuyển là 0.29 m. V1 tách hai vật và nối theo ID nhãn cho quãng dịch ngắn hơn."
+  },
+  {
+    "ep": "01-id-P20020-12",
+    "root_cause": "MDL",
+    "evidence": "id ở 1/58 frame của track. Trung vị 103 điểm LiDAR trong hộp v2 ở các frame lỗi, khoảng cách trung vị trong đoạn 32.81 m. Ở lần đổi đầu, ID nhãn 1110 → 1183 sau 1 frame. Hai track cùng tồn tại 14 frame. V1 ghép hai ID khác nhau. Sau bù chuyển động xe, tâm hai hộp nhãn cách nhau 14.62 m, hai hộp v2 cách nhau 14.77 m. Nếu giữ ID nhãn cũ, độ dịch chuyển là 10.20 m. V1 tách hai vật và nối theo ID nhãn cho quãng dịch ngắn hơn."
+  },
+  {
+    "ep": "01-id-L1239-27",
+    "root_cause": "MDL",
+    "evidence": "id ở 1/8 frame của track. Trung vị 54 điểm LiDAR trong hộp nhãn ở các frame lỗi, khoảng cách trung vị trong đoạn 37.54 m. Ở lần đổi đầu, ID dự đoán 20129 → 20189 sau 4 frame. Hai track cùng tồn tại 0 frame. V1 giữ cùng ID trên hai hộp nhãn. Sau bù chuyển động xe, tâm hai hộp nhãn cách nhau 0.37 m, hai hộp v2 cách nhau 0.21 m. Trong 3 frame nhãn giữa hai lượt khớp, trung vị 420 điểm, so với 225 và 54 điểm ở hai đầu."
+  },
+  {
+    "ep": "05-id-L1142-16",
+    "root_cause": "MDL",
+    "evidence": "id ở 1/17 frame của track. Trung vị 129 điểm LiDAR trong hộp nhãn ở các frame lỗi, khoảng cách trung vị trong đoạn 32.71 m. Ở lần đổi đầu, ID dự đoán 20038 → 20081 sau 1 frame. Hai track cùng tồn tại 13 frame. V1 giữ cùng ID trên hai hộp nhãn. Sau bù chuyển động xe, tâm hai hộp nhãn cách nhau 12.75 m, hai hộp v2 cách nhau 12.31 m."
+  },
+  {
+    "ep": "02-id-P20018-3",
+    "root_cause": "MDL",
+    "evidence": "id ở 1/4 frame của track. Trung vị 40 điểm LiDAR trong hộp v2 ở các frame lỗi, khoảng cách trung vị trong đoạn 29.06 m. Ở lần đổi đầu, ID nhãn 1118 → 1126 sau 1 frame. Hai track cùng tồn tại 3 frame. V1 ghép hai ID khác nhau. Sau bù chuyển động xe, tâm hai hộp nhãn cách nhau 3.56 m, hai hộp v2 cách nhau 3.57 m. Nếu giữ ID nhãn cũ, độ dịch chuyển là 0.20 m. V1 tách hai vật và nối theo ID nhãn cho quãng dịch ngắn hơn."
+  },
+  {
+    "ep": "03-id-P20027-8",
+    "root_cause": "MDL",
+    "evidence": "id ở 1/14 frame của track. Trung vị 1590 điểm LiDAR trong hộp v2 ở các frame lỗi, khoảng cách trung vị trong đoạn 6.81 m. Ở lần đổi đầu, ID nhãn 1136 → 1131 sau 1 frame. Hai track cùng tồn tại 14 frame. V1 ghép hai ID khác nhau. Sau bù chuyển động xe, tâm hai hộp nhãn cách nhau 3.22 m, hai hộp v2 cách nhau 3.10 m. Nếu giữ ID nhãn cũ, độ dịch chuyển là 0.08 m. V1 tách hai vật và nối theo ID nhãn cho quãng dịch ngắn hơn."
+  },
+  {
+    "ep": "03-id-L1262-51",
+    "root_cause": "SNS",
+    "evidence": "id ở 1/39 frame của track. Trung vị 987 điểm LiDAR trong hộp nhãn ở các frame lỗi, khoảng cách trung vị trong đoạn 9.5 m. Ở lần đổi đầu, ID dự đoán 20235 → 20245 sau 5 frame. Hai track cùng tồn tại 0 frame. V1 ghép hai ID khác nhau. Sau bù chuyển động xe, tâm hai hộp nhãn cách nhau 0.24 m, hai hộp v2 cách nhau 0.30 m. Trong 4 frame nhãn giữa hai lượt khớp, trung vị 0 điểm, so với 0 và 987 điểm ở hai đầu. Mã tạm. Kiểm tra độ che khuất và ảnh hưởng của việc nối lại track sau mất dấu."
+  },
+  {
+    "ep": "03-id-L1262-46",
+    "root_cause": "SNS",
+    "evidence": "id ở 1/39 frame của track. Trung vị 0 điểm LiDAR trong hộp nhãn ở các frame lỗi, khoảng cách trung vị trong đoạn 9.26 m. Ở lần đổi đầu, ID dự đoán 20131 → 20235 sau 9 frame. Hai track cùng tồn tại 0 frame. V1 ghép hai ID khác nhau. Sau bù chuyển động xe, tâm hai hộp nhãn cách nhau 29.67 m, hai hộp v2 cách nhau 29.69 m. Trong 8 frame nhãn giữa hai lượt khớp, trung vị 0 điểm, so với 201 và 0 điểm ở hai đầu. Mã tạm. Kiểm tra độ che khuất và ảnh hưởng của việc nối lại track sau mất dấu."
+  },
+  {
+    "ep": "01-cls-L1116-0",
+    "root_cause": "LBL",
+    "evidence": "cls ở 9/10 frame của track. Trung vị 157 điểm LiDAR trong hộp nhãn ở các frame lỗi, khoảng cách trung vị trong đoạn 25.2 m. V1 cũng có lỗi cùng loại ở 9/9 lượt khớp. Class phổ biến của nhãn là 2, v2 là 1. Hai bản dự đoán cùng class ở 9/9 lượt cùng khớp. Trong 15 track nhãn gần nhất theo kích thước trung vị, 15 thuộc class 1 và 0 thuộc class 2. Ngoài đoạn lỗi, 0/1 hộp nhãn thuộc class 1. Hai bản đồng thuận với bằng chứng bổ sung, nghi nhãn sai class."
+  },
+  {
+    "ep": "03-id-L1346-47",
+    "root_cause": "MDL",
+    "evidence": "id ở 1/17 frame của track. Trung vị 36 điểm LiDAR trong hộp nhãn ở các frame lỗi, khoảng cách trung vị trong đoạn 32.08 m. Ở lần đổi đầu, ID dự đoán 20227 → 20230 sau 1 frame. Hai track cùng tồn tại 16 frame. V1 giữ cùng ID trên hai hộp nhãn. Sau bù chuyển động xe, tâm hai hộp nhãn cách nhau 0.00 m, hai hộp v2 cách nhau 0.07 m."
+  },
+  {
+    "ep": "01-yaw-L1401-55",
+    "root_cause": "MDL",
+    "evidence": "yaw ở 3/12 frame của track. Trung vị 22 điểm LiDAR trong hộp nhãn ở các frame lỗi, khoảng cách trung vị trong đoạn 40.87 m. V1 cũng có lỗi cùng loại ở 0/3 lượt khớp. Trung vị lệch hướng 176.9°, nhãn nhảy tối đa 31.6° trong cửa sổ ±2 frame. V1 phù hợp với nhãn ở phần lớn frame lỗi của v2."
+  },
+  {
+    "ep": "04-id-P20225-39",
+    "root_cause": "MDL",
+    "evidence": "id ở 1/8 frame của track. Trung vị 266 điểm LiDAR trong hộp v2 ở các frame lỗi, khoảng cách trung vị trong đoạn 37.43 m. Ở lần đổi đầu, ID nhãn 1358 → 1361 sau 1 frame. Hai track cùng tồn tại 7 frame. V1 ghép hai ID khác nhau. Sau bù chuyển động xe, tâm hai hộp nhãn cách nhau 12.05 m, hai hộp v2 cách nhau 12.16 m. Nếu giữ ID nhãn cũ, độ dịch chuyển là 11.96 m. V1 tách hai vật và nối theo ID nhãn cho quãng dịch ngắn hơn."
+  },
+  {
+    "ep": "03-id-L1334-48",
+    "root_cause": "SNS",
+    "evidence": "id ở 1/22 frame của track. Trung vị 0 điểm LiDAR trong hộp nhãn ở các frame lỗi, khoảng cách trung vị trong đoạn 29.25 m. Ở lần đổi đầu, ID dự đoán 20220 → 20237 sau 10 frame. Hai track cùng tồn tại 0 frame. V1 ghép hai ID khác nhau. Sau bù chuyển động xe, tâm hai hộp nhãn cách nhau 0.33 m, hai hộp v2 cách nhau 0.77 m. Trong 9 frame nhãn giữa hai lượt khớp, trung vị 0 điểm, so với 0 và 0 điểm ở hai đầu. Mã tạm. Đo số điểm trong khoảng mất dấu để phân biệt với lỗi tracker."
+  },
+  {
+    "ep": "05-id-P20300-33",
+    "root_cause": "LBL",
+    "evidence": "id ở 1/6 frame của track. Trung vị 32 điểm LiDAR trong hộp v2 ở các frame lỗi, khoảng cách trung vị trong đoạn 53.6 m. Ở lần đổi đầu, ID nhãn 1427 → 1423 sau 1 frame. Hai track cùng tồn tại 6 frame. V1 giữ cùng ID trên hai hộp nhãn. Sau bù chuyển động xe, tâm hai hộp nhãn cách nhau 10.67 m, hai hộp v2 cách nhau 10.86 m. Nếu giữ ID nhãn cũ, độ dịch chuyển là 12.83 m. Mã tạm. Kiểm tra khả năng hai nhãn hoán đổi tại điểm giao."
+  },
+  {
+    "ep": "01-id-L1114-18",
+    "root_cause": "MDL",
+    "evidence": "id ở 1/26 frame của track. Trung vị 58 điểm LiDAR trong hộp nhãn ở các frame lỗi, khoảng cách trung vị trong đoạn 47.58 m. Ở lần đổi đầu, ID dự đoán 20009 → 20115 sau 3 frame. Hai track cùng tồn tại 0 frame. V1 giữ cùng ID trên hai hộp nhãn. Sau bù chuyển động xe, tâm hai hộp nhãn cách nhau 30.17 m, hai hộp v2 cách nhau 30.48 m. Trong 2 frame nhãn giữa hai lượt khớp, trung vị 63 điểm, so với 52 và 58 điểm ở hai đầu."
+  },
+  {
+    "ep": "01-cls-L1350-40",
+    "root_cause": "LBL",
+    "evidence": "cls ở 2/5 frame của track. Trung vị 91 điểm LiDAR trong hộp nhãn ở các frame lỗi, khoảng cách trung vị trong đoạn 42.2 m. V1 cũng có lỗi cùng loại ở 2/2 lượt khớp. Class phổ biến của nhãn là 1, v2 là 2. Hai bản dự đoán cùng class ở 2/2 lượt cùng khớp. Trong 15 track nhãn gần nhất theo kích thước trung vị, 3 thuộc class 2 và 12 thuộc class 1. Ngoài đoạn lỗi, 0/3 hộp nhãn thuộc class 2. Mã tạm. So kích thước và hình dạng cụm điểm với các track cùng class."
+  },
+  {
+    "ep": "05-id-P20038-16",
+    "root_cause": "MDL",
+    "evidence": "id ở 1/17 frame của track. Trung vị 51 điểm LiDAR trong hộp v2 ở các frame lỗi, khoảng cách trung vị trong đoạn 34.26 m. Ở lần đổi đầu, ID nhãn 1142 → 1186 sau 1 frame. Hai track cùng tồn tại 13 frame. V1 ghép hai ID khác nhau. Sau bù chuyển động xe, tâm hai hộp nhãn cách nhau 14.60 m, hai hộp v2 cách nhau 14.67 m. Nếu giữ ID nhãn cũ, độ dịch chuyển là 12.75 m. V1 tách hai vật và nối theo ID nhãn cho quãng dịch ngắn hơn."
+  },
+  {
+    "ep": "01-cls-L1196-10",
+    "root_cause": "LBL",
+    "evidence": "cls ở 5/5 frame của track. Trung vị 58 điểm LiDAR trong hộp nhãn ở các frame lỗi, khoảng cách trung vị trong đoạn 36.23 m. V1 cũng có lỗi cùng loại ở 5/5 lượt khớp. Class phổ biến của nhãn là 2, v2 là 1. Hai bản dự đoán cùng class ở 5/5 lượt cùng khớp. Trong 15 track nhãn gần nhất theo kích thước trung vị, 15 thuộc class 1 và 0 thuộc class 2. Hai bản đồng thuận với bằng chứng bổ sung, nghi nhãn sai class."
+  },
+  {
+    "ep": "03-miss-L1265-22",
+    "root_cause": "PRC",
+    "evidence": "miss ở 3/4 frame của track. Trung vị 40 điểm LiDAR trong hộp nhãn ở các frame lỗi, khoảng cách trung vị trong đoạn 21.35 m. 1/3 frame lỗi gần khoảng đứt, cao nhất 33 track cùng loại lỗi so với trung bình 5.1 ở xa khoảng đứt. V1 khớp 0/3 hộp này. Có 1/3 frame dưới 8 điểm. Trong 1 frame lân cận cách tối đa 3 frame, trung vị 324 điểm và v2 khớp 1 lần. Tỷ lệ bỏ sót trên các track khác là 94.4% trong các frame lỗi và 24.0% ở phần còn lại. Thử lệch ±1 frame, 3/3 lượt vừa khớp lại track vừa tăng ít nhất 4 cặp toàn cảnh (mức tăng cao nhất 28). Dấu hiệu lệch frame xuất hiện ở cả track và toàn cảnh."
+  },
+  {
+    "ep": "05-miss-L1545-45",
+    "root_cause": "SNS",
+    "evidence": "miss ở 4/5 frame của track. Trung vị 0 điểm LiDAR trong hộp nhãn ở các frame lỗi, khoảng cách trung vị trong đoạn 53.22 m. V1 khớp 0/4 hộp này. Có 4/4 frame dưới 8 điểm. Trong 1 frame lân cận cách tối đa 3 frame, trung vị 7 điểm và v2 khớp 1 lần. Tỷ lệ bỏ sót trên các track khác là 54.8% trong các frame lỗi và 13.3% ở phần còn lại. Thử lệch ±1 frame, 0/4 lượt vừa khớp lại track vừa tăng ít nhất 4 cặp toàn cảnh (mức tăng cao nhất 0). Mã tạm. So mật độ điểm trước và sau đoạn mất dấu để loại trừ nhãn lệch."
+  },
+  {
+    "ep": "01-miss-L1386-45",
+    "root_cause": "SNS",
+    "evidence": "miss ở 6/15 frame của track. Trung vị 0 điểm LiDAR trong hộp nhãn ở các frame lỗi, khoảng cách trung vị trong đoạn 44.55 m. V1 khớp 0/6 hộp này. Có 6/6 frame dưới 8 điểm. Trong 3 frame lân cận cách tối đa 3 frame, trung vị 1426 điểm và v2 khớp 3 lần. Tỷ lệ bỏ sót trên các track khác là 30.7% trong các frame lỗi và 16.9% ở phần còn lại. Thử lệch ±1 frame, 0/6 lượt vừa khớp lại track vừa tăng ít nhất 4 cặp toàn cảnh (mức tăng cao nhất 0). Mã tạm. So mật độ điểm trước và sau đoạn mất dấu để loại trừ nhãn lệch."
+  },
+  {
+    "ep": "03-miss-L1259-22",
+    "root_cause": "PRC",
+    "evidence": "miss ở 7/39 frame của track. Trung vị 0 điểm LiDAR trong hộp nhãn ở các frame lỗi, khoảng cách trung vị trong đoạn 60.55 m. 1/7 frame lỗi gần khoảng đứt, cao nhất 33 track cùng loại lỗi so với trung bình 5.1 ở xa khoảng đứt. V1 khớp 0/7 hộp này. Có 7/7 frame dưới 8 điểm. Trong 6 frame lân cận cách tối đa 3 frame, trung vị 18 điểm và v2 khớp 6 lần. Tỷ lệ bỏ sót trên các track khác là 93.1% trong các frame lỗi và 22.2% ở phần còn lại. Thử lệch ±1 frame, 7/7 lượt vừa khớp lại track vừa tăng ít nhất 4 cặp toàn cảnh (mức tăng cao nhất 28). Dấu hiệu lệch frame xuất hiện ở cả track và toàn cảnh."
+  },
+  {
+    "ep": "04-miss-L1259-21",
+    "root_cause": "MDL",
+    "evidence": "miss ở 4/7 frame của track. Trung vị 97 điểm LiDAR trong hộp nhãn ở các frame lỗi, khoảng cách trung vị trong đoạn 17.86 m. V1 khớp 3/4 hộp này. Có 1/4 frame dưới 8 điểm. V2 mất phần lớn lượt khớp mà v1 giữ được. Trong 3 frame lân cận cách tối đa 3 frame, trung vị 15 điểm và v2 khớp 3 lần. Tỷ lệ bỏ sót trên các track khác là 48.3% trong các frame lỗi và 20.4% ở phần còn lại. Thử lệch ±1 frame, 0/4 lượt vừa khớp lại track vừa tăng ít nhất 4 cặp toàn cảnh (mức tăng cao nhất 0)."
+  },
+  {
+    "ep": "03-fp-P20132-22",
+    "root_cause": "PRC",
+    "evidence": "fp ở 4/5 frame của track. Trung vị 130.5 điểm LiDAR trong hộp v2 ở các frame lỗi, khoảng cách trung vị trong đoạn 40.79 m. 1/4 frame lỗi gần khoảng đứt, cao nhất 34 track cùng loại lỗi so với trung bình 2.1 ở xa khoảng đứt. Có 4/4 frame trùng dự đoán dư v1 ở IoU ≥ 0,3 và 0/4 frame chồng nhãn ở cùng ngưỡng. Có 4/4 hộp đạt 8 điểm, biên độ cạnh lớn nhất so với trung vị là 25%. Sau bù chuyển động xe, trung vị dịch tâm 0.30 m trên 3 cặp frame liền nhau. Thử lệch ±1 frame, 3/4 lượt vừa khớp lại track vừa tăng ít nhất 4 cặp toàn cảnh (mức tăng cao nhất 29). Dấu hiệu lệch frame xuất hiện ở cả track và toàn cảnh."
+  },
+  {
+    "ep": "04-fp-P20155-21",
+    "root_cause": "LBL",
+    "evidence": "fp ở 5/6 frame của track. Trung vị 78 điểm LiDAR trong hộp v2 ở các frame lỗi, khoảng cách trung vị trong đoạn 28.67 m. Có 5/5 frame trùng dự đoán dư v1 ở IoU ≥ 0,3 và 0/5 frame chồng nhãn ở cùng ngưỡng. Có 5/5 hộp đạt 8 điểm, biên độ cạnh lớn nhất so với trung vị là 13%. Sau bù chuyển động xe, trung vị dịch tâm 0.49 m trên 4 cặp frame liền nhau. Thử lệch ±1 frame, 0/5 lượt vừa khớp lại track vừa tăng ít nhất 4 cặp toàn cảnh (mức tăng cao nhất 0). Mã tạm. Xác minh cụm điểm là vật thuộc danh mục gán nhãn, tránh thêm nhãn cho nền bị cả hai bản nhận nhầm."
+  },
+  {
+    "ep": "05-miss-L1582-52",
+    "root_cause": "LBL",
+    "evidence": "miss ở 5/5 frame của track. Trung vị 0 điểm LiDAR trong hộp nhãn ở các frame lỗi, khoảng cách trung vị trong đoạn 25.97 m. V1 khớp 0/5 hộp này. Có 5/5 frame dưới 8 điểm. Tỷ lệ bỏ sót trên các track khác là 22.7% trong các frame lỗi và 15.4% ở phần còn lại. Thử lệch ±1 frame, 0/5 lượt vừa khớp lại track vừa tăng ít nhất 4 cặp toàn cảnh (mức tăng cao nhất 0). Mã tạm. Hộp trống toàn track. Kiểm tra vùng che khuất và cụm điểm lân cận để loại trừ SNS."
+  },
+  {
+    "ep": "03-fp-P20169-24",
+    "root_cause": "PRC",
+    "evidence": "fp ở 4/5 frame của track. Trung vị 20 điểm LiDAR trong hộp v2 ở các frame lỗi, khoảng cách trung vị trong đoạn 50.99 m. Có 4/4 frame trùng dự đoán dư v1 ở IoU ≥ 0,3 và 0/4 frame chồng nhãn ở cùng ngưỡng. Có 4/4 hộp đạt 8 điểm, biên độ cạnh lớn nhất so với trung vị là 31%. Sau bù chuyển động xe, trung vị dịch tâm 1.30 m trên 3 cặp frame liền nhau. Thử lệch ±1 frame, 4/4 lượt vừa khớp lại track vừa tăng ít nhất 4 cặp toàn cảnh (mức tăng cao nhất 19). Dấu hiệu lệch frame xuất hiện ở cả track và toàn cảnh."
+  },
+  {
+    "ep": "04-miss-L1181-14",
+    "root_cause": "SNS",
+    "evidence": "miss ở 6/14 frame của track. Trung vị 0 điểm LiDAR trong hộp nhãn ở các frame lỗi, khoảng cách trung vị trong đoạn 20.43 m. V1 khớp 0/6 hộp này. Có 6/6 frame dưới 8 điểm. Trong 4 frame lân cận cách tối đa 3 frame, trung vị 558.5 điểm và v2 khớp 4 lần. Tỷ lệ bỏ sót trên các track khác là 33.3% trong các frame lỗi và 23.1% ở phần còn lại. Thử lệch ±1 frame, 0/6 lượt vừa khớp lại track vừa tăng ít nhất 4 cặp toàn cảnh (mức tăng cao nhất 0). Mã tạm. So mật độ điểm trước và sau đoạn mất dấu để loại trừ nhãn lệch."
+  },
+  {
+    "ep": "04-miss-L1209-12",
+    "root_cause": "SNS",
+    "evidence": "miss ở 3/6 frame của track. Trung vị 0 điểm LiDAR trong hộp nhãn ở các frame lỗi, khoảng cách trung vị trong đoạn 32.58 m. V1 khớp 0/3 hộp này. Có 3/3 frame dưới 8 điểm. Trong 3 frame lân cận cách tối đa 3 frame, trung vị 93 điểm và v2 khớp 3 lần. Tỷ lệ bỏ sót trên các track khác là 40.9% trong các frame lỗi và 23.8% ở phần còn lại. Thử lệch ±1 frame, 0/3 lượt vừa khớp lại track vừa tăng ít nhất 4 cặp toàn cảnh (mức tăng cao nhất 0). Mã tạm. So mật độ điểm trước và sau đoạn mất dấu để loại trừ nhãn lệch."
+  },
+  {
+    "ep": "05-miss-L1179-6",
+    "root_cause": "MDL",
+    "evidence": "miss ở 4/9 frame của track. Trung vị 30.5 điểm LiDAR trong hộp nhãn ở các frame lỗi, khoảng cách trung vị trong đoạn 34.38 m. V1 khớp 2/4 hộp này. Có 1/4 frame dưới 8 điểm. Trong 5 frame lân cận cách tối đa 3 frame, trung vị 23 điểm và v2 khớp 5 lần. Tỷ lệ bỏ sót trên các track khác là 11.7% trong các frame lỗi và 16.1% ở phần còn lại. Thử lệch ±1 frame, 0/4 lượt vừa khớp lại track vừa tăng ít nhất 4 cặp toàn cảnh (mức tăng cao nhất 0). Mã tạm. Kiểm tra độ lệch tâm nhãn so với cụm điểm để phân biệt LBL với lỗi bỏ sót chung."
+  },
+  {
+    "ep": "03-miss-L1267-22",
+    "root_cause": "PRC",
+    "evidence": "miss ở 3/4 frame của track. Trung vị 0 điểm LiDAR trong hộp nhãn ở các frame lỗi, khoảng cách trung vị trong đoạn 48.97 m. 1/3 frame lỗi gần khoảng đứt, cao nhất 33 track cùng loại lỗi so với trung bình 5.1 ở xa khoảng đứt. V1 khớp 0/3 hộp này. Có 2/3 frame dưới 8 điểm. Trong 1 frame lân cận cách tối đa 3 frame, trung vị 682 điểm và v2 khớp 1 lần. Tỷ lệ bỏ sót trên các track khác là 94.4% trong các frame lỗi và 24.0% ở phần còn lại. Thử lệch ±1 frame, 3/3 lượt vừa khớp lại track vừa tăng ít nhất 4 cặp toàn cảnh (mức tăng cao nhất 28). Dấu hiệu lệch frame xuất hiện ở cả track và toàn cảnh."
+  },
+  {
+    "ep": "03-miss-L1248-21",
+    "root_cause": "PRC",
+    "evidence": "miss ở 3/3 frame của track. Trung vị 0 điểm LiDAR trong hộp nhãn ở các frame lỗi, khoảng cách trung vị trong đoạn 38.51 m. 2/3 frame lỗi gần khoảng đứt, cao nhất 33 track cùng loại lỗi so với trung bình 5.1 ở xa khoảng đứt. V1 khớp 1/3 hộp này. Có 2/3 frame dưới 8 điểm. Tỷ lệ bỏ sót trên các track khác là 53.2% trong các frame lỗi và 25.8% ở phần còn lại. Lỗi tăng đồng thời trên nhiều track quanh khoảng đứt, nghi gián đoạn đồng bộ. Thử lệch ±1 frame, 2/3 lượt vừa khớp lại track vừa tăng ít nhất 4 cặp toàn cảnh (mức tăng cao nhất 28). Dấu hiệu lệch frame xuất hiện ở cả track và toàn cảnh."
+  },
+  {
+    "ep": "03-miss-L1337-39",
+    "root_cause": "SNS",
+    "evidence": "miss ở 14/21 frame của track. Trung vị 0 điểm LiDAR trong hộp nhãn ở các frame lỗi, khoảng cách trung vị trong đoạn 32.67 m. V1 khớp 0/14 hộp này. Có 13/14 frame dưới 8 điểm. Trong 4 frame lân cận cách tối đa 3 frame, trung vị 15 điểm và v2 khớp 4 lần. Tỷ lệ bỏ sót trên các track khác là 52.3% trong các frame lỗi và 22.1% ở phần còn lại. Thử lệch ±1 frame, 0/14 lượt vừa khớp lại track vừa tăng ít nhất 4 cặp toàn cảnh (mức tăng cao nhất 3). Mã tạm. So mật độ điểm trước và sau đoạn mất dấu để loại trừ nhãn lệch."
+  },
+  {
+    "ep": "01-miss-L1256-23",
+    "root_cause": "MDL",
+    "evidence": "miss ở 4/5 frame của track. Trung vị 66.5 điểm LiDAR trong hộp nhãn ở các frame lỗi, khoảng cách trung vị trong đoạn 19.14 m. V1 khớp 4/4 hộp này. Có 0/4 frame dưới 8 điểm. V2 mất phần lớn lượt khớp mà v1 giữ được. Trong 1 frame lân cận cách tối đa 3 frame, trung vị 160 điểm và v2 khớp 1 lần. Tỷ lệ bỏ sót trên các track khác là 12.1% trong các frame lỗi và 19.2% ở phần còn lại. Thử lệch ±1 frame, 0/4 lượt vừa khớp lại track vừa tăng ít nhất 4 cặp toàn cảnh (mức tăng cao nhất 0)."
+  }
+]

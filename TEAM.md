@@ -1,11 +1,15 @@
 # Thành viên và phân công · Day 28
 
-- Tên nhóm
-- Mã nhóm dùng cho evalkit và giao diện
+- Tên nhóm: T045
+- Mã nhóm dùng cho evalkit và giao diện: T045
 
 | Họ và tên | MSSV | Vai trò | Phần việc |
 | --- | --- | --- | --- |
-| | | | |
+| Nguyễn Xuân Khánh | 2A2020603075 | P1 · Trưởng đánh giá | T2–T3: `metrics_repro.md`, `slices.md` |
+| Vũ Việt Anh | 2A202603214 | P2 · Trưởng phân loại | T4: `triage.json`, `sample40.json` |
+| Nguyễn Viết Minh Hoàng | 2A202603281 | P3 · Trưởng sửa nhãn | T5: `fixes.csv` và căn cứ sửa |
+| Huỳnh Nhật Quang | 2A202603113 | P4 · Trưởng báo cáo, P5 · Điều phối | T6: báo cáo nhóm, quyết định, slide; giữ giờ, gắn tag |
+| Võ Khắc Xuân Nguyên | 2S202603122 | P4 · Trưởng báo cáo, P5 · Điều phối | T6: báo cáo nhóm, quyết định, slide; giữ giờ, gắn tag |
 
 | Mã | Vai trò | Dẫn chặng | Việc chính |
 | --- | --- | --- | --- |
